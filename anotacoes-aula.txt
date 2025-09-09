@@ -1,0 +1,10 @@
+//Para "startar" o projeto com tailwind é necessário colocar o seguinte código no TERMINAL
+
+npm init -y
+
+// Sem o -y o projeto vai te encher de perguntas para colocar no projeto
+
+//Criar uma pasta "src" para criar arquivos que não serão postados
+
+// No "package.json" alterar o "test" para "dev" e colocar nos dois pontos "npx @tailwindcss/cli -i ./src/input.css -o ./src/output.css --watch"
+
